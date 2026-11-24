@@ -35,10 +35,11 @@ Template stuff for nickk:
 
 ## Deployment 
 
-### Proxmox Virtual Environment/LXC, and Incus
-- MickLesk's Community Script: https://community-scripts.org/scripts/chatto, MIT  
-  This closely follows Chatto's release cycle.
+### Provisioning
 
+- **Proxmox Virtual Environment/LXC, and Incus** - MickLesk's Community Script: https://community-scripts.org/scripts/chatto, MIT  
+  This closely follows Chatto's release cycle.  
+  
 ### Installation Variants
 
 - lizzard77's **chatto-ttrpg-patches**: https://github.com/lizzard77/chatto-ttrpg-patches, AGPL-3.0  
@@ -47,12 +48,13 @@ Template stuff for nickk:
   [0.4] "It's a 1 shot script for setting up a Chatto Server on a MacBook which allows anyone on the same LAN to join. Includes some built-in bots for fetching news if there's still intermittent internet connection."  
   While this installs a 0.4 version of Chatto, the purpose of this package is to have a one-stop solution for the use cases in a civil defense situation.  
 
-### Operations Helpers 
+### Operations Helpers  
 
 - SeanGSR's **chatto-admin** as alternative to Chatto's *Operator CLI*: https://github.com/SeanGSR/chatto-admin, *A community made Admin Panel for Chatto*, MIT  
   [0.4] Chatto 0.4 has made a deliberate security/AX choice of having certain administration functionality exposed only at its *Operator CLI* for the time being. If you need or want to have a web interface nevertheless - including all the potential drawbacks that might bring - this project is for you. Make sure you and your agent read its SECURITY.md before deploying.  
   *NB: Entry will be attic'd no earlier than 2026-11-27, barring 0.5+ readiness.*  
-
+- xtian's **pulumi-chatto**: https://github.com/xtian/pulumi-chatto, *Manage Chatto servers with Pulumi*, Apache-2.0  
+  A Pulumi provider to manage Chatto servers (room groups, rooms, memberships, roles and permissions, bots and bot permissions). Pulumi is an Infrastructure-as-code platform that supports multiple languages (among others: Python, HCL, and its own YAML dialect) to provision and manage infrastructure.  
 ### Attic
 
 #### AWS Lightsail 
