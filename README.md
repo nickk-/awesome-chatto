@@ -10,7 +10,7 @@ Chatto is a *A fully-featured team and group chat application that you can easil
 
 NB: Chatto currently is pre-1.0 software. Consequently, some breakage *will* occur. Most authors are on Chatto HQ, so stop by and share your experiences.  
 
-Most entries here assume 0.5+ servers. **Do not install anything 0.4 at this point.** We are close to 0.6 being released.  
+Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.0.  
 
 NB: For those operators that followed beta / release candidate cycle and wish to hit stable -- if you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
 
@@ -62,7 +62,7 @@ Template stuff for nickk:
   [0.4] Lightsail is AWS's Virtual Private Server (VPS) offering. This repository guides you through installing Chatto 0.4 on Lightsail.  
   *NB: Entry will be removed no later than 2026-12-01, barring 0.5+ readiness.*  
   
-### Nix
+#### Nix
 - abl's **nix-chatto**: https://github.com/abl/nix-chatto, *Nix flake for the Chatto release binary*, MIT  
   [0.4] Nix is a package manager, and NixOS is a Linux distribution based on Nix. It allows for reproducible builds and deployments, think "OS as code" - a declarative system configuration. A *Flake* can be imagined as part of a pipeline that builds these declarations, so nix-chatto is a quasi-installer for Chatto on NixOS.  
   NB: Do *not* install new servers with 0.4.  
@@ -82,9 +82,9 @@ NB: If compatibility between your App wrapper and a server breaks due to differe
 
 ### Browser extensions
 These enrich Chatto's standard web client experience. 
-- SeanGSR's Chromium extension: https://github.com/SeanGSR/chatto-enhancer, *Chatto Enhancer*, MIT  
-  [0.4] Currently aimed at Chatto 0.4. The extension provides enhancements for voice/video chat UI and chat bar (namely: Emoji picker, Giphy integration, local nicknames, enhanced theming, and Markdown controls).  
-  NB: It's likely that SeanGSR will update the extension as soon as the feature set for Chatto 0.5 stabilises.  
+- SeanGSR's **chatto-enhancer**: https://github.com/SeanGSR/chatto-enhancer, *Chatto Enhancer*, MIT  
+  Chromium and Firefox. Private saved messages, message templates, Giphy integration, local nicknames/notes/tags, per-feature switches. No telemetry, all data in extension-local storage, selfhosted servers opt-in per origin.  
+  NB: Updated against 0.6, but 0.5 compatible.  
         
 ### Alternative clients
 These are alternative Chatto client implementations, usually focussing on text (chat) experience - leaving out audio and video calls.  
@@ -182,8 +182,10 @@ On Chatto HQ, we also had people importing their chat history from ChatGPT<!-- ,
 - Chatto's documentation:
   - stable: https://docs.chatto.run/
   - dev: https://dev-docs.chatto.run/
+- About **Chatto 0.7**:
+  - Milestone Plan: https://github.com/chattocorp/chatto/milestone/6
 - About **Chatto 0.6**:
-  - Milestone Plan: https://github.com/chattocorp/chatto/milestone/5
+  - Release Notes: https://github.com/chattocorp/chatto/releases/tag/v0.6.0
 - About **Chatto 0.5**:
   - Release Notes: https://github.com/chattocorp/chatto/releases/tag/v0.5.0
 - **Meta**:
