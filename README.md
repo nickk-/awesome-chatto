@@ -39,6 +39,9 @@ Template stuff for nickk:
 
 - **Proxmox Virtual Environment/LXC, and Incus** - MickLesk's Community Script: https://community-scripts.org/scripts/chatto, MIT  
   This closely follows Chatto's release cycle.  
+- abl's **nix-chatto**: https://github.com/abl/nix-chatto, *Nix flake for the Chatto release binary*, MIT  
+  Nix is a package manager, and NixOS is a Linux distribution based on Nix. It allows for reproducible builds and deployments, think "OS as code" - a declarative system configuration. A *Flake* can be imagined as part of a pipeline that builds these declarations, so nix-chatto is a quasi-installer for Chatto on NixOS.  
+  NB: Go find the repo's 0.6 branch. Do not install Chatto sub 0.6.
   
 ### Installation Variants
 
@@ -55,17 +58,12 @@ Template stuff for nickk:
   *NB: Entry will be attic'd no earlier than 2026-11-27, barring 0.5+ readiness.*  
 - xtian's **pulumi-chatto**: https://github.com/xtian/pulumi-chatto, *Manage Chatto servers with Pulumi*, Apache-2.0  
   A Pulumi provider to manage Chatto servers (room groups, rooms, memberships, roles and permissions, bots and bot permissions). Pulumi is an Infrastructure-as-code platform that supports multiple languages (among others: Python, HCL, and its own YAML dialect) to provision and manage infrastructure.  
+
 ### Attic
 
 #### AWS Lightsail 
 - jessedc's **chatto-on-lightsail**: https://github.com/jessedc/chatto-on-lightsail, MIT  
   [0.4] Lightsail is AWS's Virtual Private Server (VPS) offering. This repository guides you through installing Chatto 0.4 on Lightsail.  
-  *NB: Entry will be removed no later than 2026-12-01, barring 0.5+ readiness.*  
-  
-#### Nix
-- abl's **nix-chatto**: https://github.com/abl/nix-chatto, *Nix flake for the Chatto release binary*, MIT  
-  [0.4] Nix is a package manager, and NixOS is a Linux distribution based on Nix. It allows for reproducible builds and deployments, think "OS as code" - a declarative system configuration. A *Flake* can be imagined as part of a pipeline that builds these declarations, so nix-chatto is a quasi-installer for Chatto on NixOS.  
-  NB: Do *not* install new servers with 0.4.  
   *NB: Entry will be removed no later than 2026-12-01, barring 0.5+ readiness.*  
 
 ## Frontend
