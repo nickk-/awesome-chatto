@@ -41,7 +41,7 @@ Template stuff for nickk:
   This closely follows Chatto's release cycle.  
 - abl's **nix-chatto**: https://github.com/abl/nix-chatto, *Nix flake for the Chatto release binary*, MIT  
   Nix is a package manager, and NixOS is a Linux distribution based on Nix. It allows for reproducible builds and deployments, think "OS as code" - a declarative system configuration. A *Flake* can be imagined as part of a pipeline that builds these declarations, so nix-chatto is a quasi-installer for Chatto on NixOS.  
-  NB: Go find the repo's 0.6 branch. Do not install Chatto sub 0.6.
+  NB: Go find the repo's 0.6 branch. Do *not* install Chatto sub 0.6.
   
 ### Installation Variants
 
@@ -184,8 +184,6 @@ On Chatto HQ, we also had people importing their chat history from ChatGPT<!-- ,
   - Milestone Plan: https://github.com/chattocorp/chatto/milestone/6
 - About **Chatto 0.6**:
   - Release Notes: https://github.com/chattocorp/chatto/releases/tag/v0.6.0
-- About **Chatto 0.5**:
-  - Release Notes: https://github.com/chattocorp/chatto/releases/tag/v0.5.0
 - **Meta**:
   - [Article] Mans, Hendrik: "Chatto is Robots", personal blog, https://www.hmans.dev/blog/chatto-is-robots, 2026-07-16  
     Hendrik reflecting on his agentic development flow.
