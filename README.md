@@ -12,7 +12,7 @@ NB: Chatto currently is pre-1.0 software. Consequently, some breakage *will* occ
 
 Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.0.  
 
-NB: For those operators that followed beta / release candidate cycle and wish to hit stable -- if you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
+> For those operators that followed beta / release candidate cycle and wish to hit stable -- if you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
 
 <!-- 
 
@@ -69,11 +69,10 @@ Template stuff for nickk:
 ## Frontend
 
 ### App Wrappers
-These applications are native wrappers around Chatto's web frontend. This results in a standalone experience that includes native OS notifications, and badges.  
-  
-*Since 0.5, there are official ChattoCorp desktop apps (Linux, macOS, Windows) with the PWA remaining an excellent choice.*  
+These applications are native wrappers around Chatto's web frontend. This results in a standalone experience that includes native OS 
+notifications, and badges. These are an alternative to Chatto's official desktop apps (Linux, macOS, Windows). The PWA also remains an excellent choice, especially on mobile devices.  
 
-NB: If compatibility between your App wrapper and a server breaks due to different upgrade policies, you can always use that server's native web interface.  
+NB: If compatibility between your App wrapper and a server breaks due to different upgrade policies, you can always switch seamlessly to that server's in-built web frontend.  
   
 - Teal's Tauri shell: https://github.com/teal-bauer/chatto-tauri, AGPL-3.0+  
   The very first community-made shell, follows Chatto's (beta/RC) release cycle. 
