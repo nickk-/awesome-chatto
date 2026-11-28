@@ -53,15 +53,14 @@ Template stuff for nickk:
 
 ### Operations Helpers  
 
-- SeanGSR's **chatto-admin** as alternative to Chatto's *Operator CLI*: https://github.com/SeanGSR/chatto-admin, *A community made Admin Panel for Chatto*, MIT  
-  [0.4] Chatto 0.4 has made a deliberate security/AX choice of having certain administration functionality exposed only at its *Operator CLI* for the time being. If you need or want to have a web interface nevertheless - including all the potential drawbacks that might bring - this project is for you. Make sure you and your agent read its SECURITY.md before deploying.  
-  *NB: Entry will be attic'd no earlier than 2026-11-27, barring 0.5+ readiness.*  
 - xtian's **pulumi-chatto**: https://github.com/xtian/pulumi-chatto, *Manage Chatto servers with Pulumi*, Apache-2.0  
   A Pulumi provider to manage Chatto servers (room groups, rooms, memberships, roles and permissions, bots and bot permissions). Pulumi is an Infrastructure-as-code platform that supports multiple languages (among others: Python, HCL, and its own YAML dialect) to provision and manage infrastructure.  
 
 ### Attic
 
-#### AWS Lightsail 
+- SeanGSR's **chatto-admin** as alternative to Chatto's *Operator CLI*: https://github.com/SeanGSR/chatto-admin, *A community made Admin Panel for Chatto*, MIT  
+  [0.4] Chatto 0.4 has made a deliberate security/AX choice of having certain administration functionality exposed only at its *Operator CLI* for the time being. If you need or want to have a web interface nevertheless - including all the potential drawbacks that might bring - this project is for you. Make sure you and your agent read its SECURITY.md before deploying.  
+  *NB: Entry will be removed no later than 2026-12-04, barring 0.5+ readiness.*  
 - jessedc's **chatto-on-lightsail**: https://github.com/jessedc/chatto-on-lightsail, MIT  
   [0.4] Lightsail is AWS's Virtual Private Server (VPS) offering. This repository guides you through installing Chatto 0.4 on Lightsail.  
   *NB: Entry will be removed no later than 2026-12-01, barring 0.5+ readiness.*  
@@ -72,7 +71,7 @@ Template stuff for nickk:
 These applications are native wrappers around Chatto's web frontend. This results in a standalone experience that includes native OS 
 notifications, and badges. These are an alternative to Chatto's official desktop apps (Linux, macOS, Windows). The PWA also remains an excellent choice, especially on mobile devices.  
 
-NB: If compatibility between your App wrapper and a server breaks due to different upgrade policies, you can always switch seamlessly to that server's in-built web frontend.  
+NB: If compatibility between your App wrapper and a server breaks due to different upgrade policies, you can always switch seamlessly to that server's built-in web frontend.  
   
 - Teal's Tauri shell: https://github.com/teal-bauer/chatto-tauri, AGPL-3.0+  
   The very first community-made shell, follows Chatto's (beta/RC) release cycle. 
