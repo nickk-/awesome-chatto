@@ -22,6 +22,12 @@ Template stuff for nickk:
 
 --> 
 
+--- 
+
+**Year's end mad people's charity mini project: A Tiktok dance for Chatto?!** Learn more on [this thread on Chatto HQ](https://chat.chatto.run/chat/-/RaCrh0OvQDJADWO/Ew3k5468lANWBTN/m/Ew3k5468lANWBTN).
+
+---
+
 ## Table of Contents
 
 * [Deployment](#deployment)
