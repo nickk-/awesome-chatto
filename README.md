@@ -19,6 +19,7 @@ Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.0.
 Template stuff for nickk: 
 
   *NB: Entry will be attic'd no earlier than 2026-11-24, barring 0.6+ readiness.*  
+  *NB: Entry will be removed no later than 2026-12-04, barring 0.6+ readiness.* 
 
 --> 
 
@@ -146,6 +147,8 @@ NB: You totally could build a bridge using one of the alternative clients listed
 
 If your prefered language has no entry yet: **Chatto's APIs have reflection enabled (are self-describing).**  
 
+- **Elixir/Erlang:** 
+  - xtian's **elixier-chatto**: https://github.com/xtian/elixir-chatto, *Generated Elixir client for Chatto's Connect API*, Apache-2.0
 - **Java:**
   - Freakynit's **chatto-java-sdk**: https://github.com/freakynit/chatto-java-sdk, *A Chatto API Library for Java that allows you to interact with a Chatto instance*, MIT
 - **Python:**
