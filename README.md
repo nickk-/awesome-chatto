@@ -67,9 +67,7 @@ Template stuff for nickk:
 - SeanGSR's **chatto-admin** as alternative to Chatto's *Operator CLI*: https://github.com/SeanGSR/chatto-admin, *A community made Admin Panel for Chatto*, MIT  
   [0.4] Chatto 0.4 has made a deliberate security/AX choice of having certain administration functionality exposed only at its *Operator CLI* for the time being. If you need or want to have a web interface nevertheless - including all the potential drawbacks that might bring - this project is for you. Make sure you and your agent read its SECURITY.md before deploying.  
   *NB: Entry will be removed no later than 2026-12-04, barring 0.6+ readiness.*  
-- jessedc's **chatto-on-lightsail**: https://github.com/jessedc/chatto-on-lightsail, MIT  
-  [0.4] Lightsail is AWS's Virtual Private Server (VPS) offering. This repository guides you through installing Chatto 0.4 on Lightsail.  
-  *NB: Entry will be removed no later than 2026-12-01, barring 0.6+ readiness.*  
+ 
 
 ## Frontend
 
