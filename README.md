@@ -10,9 +10,9 @@ Chatto is a *A fully-featured team and group chat application that you can easil
 
 NB: Chatto currently is pre-1.0 software. Consequently, some breakage *will* occur. Most authors are on Chatto HQ, so stop by and share your experiences.  
 
-Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.0.  
+Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.+  
 
-> For those operators that followed beta / release candidate cycle and wish to hit stable -- if you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
+> For those operators that followed beta / release candidate cycle and wish to hit stable: If you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
 
 <!-- 
 
@@ -185,6 +185,7 @@ On Chatto HQ, we also had people importing their chat history from ChatGPT<!-- ,
 - Chatto's documentation:
   - stable: https://docs.chatto.run/
   - dev: https://dev-docs.chatto.run/
+  - Whatto Chatto? How Chatto works, and why: https://whatto.chatto.run/
 - About **Chatto 0.7**:
   - Milestone Plan: https://github.com/chattocorp/chatto/milestone/6
 - About **Chatto 0.6**:
