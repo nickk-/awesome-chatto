@@ -10,7 +10,7 @@ Chatto is a *A fully-featured team and group chat application that you can easil
 
 NB: Chatto currently is pre-1.0 software. Consequently, some breakage *will* occur. Most authors are on Chatto HQ, so stop by and share your experiences.  
 
-Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6.+  
+Most entries here assume 0.5+ servers. For a fresh install, go for Chatto 0.6+  
 
 > For those operators that followed beta / release candidate cycle and wish to hit stable: If you use Docker, just make sure you switch from *chatto:next* to *chatto:latest* now.  
 
@@ -118,7 +118,7 @@ To keep on using your Matrix client, see also *Bridges* below.
 
   - PaulK's **Hermes Chatto Plugin**: https://forgejo.netdome.biz/paul/hermes-chatto-plugin, *Full-featured Hermes Chatto Plugin. So you can use Chatto to talk to your Hermes Agent*, MIT  
   This first started out as a fork of Kaihanga's [work](https://github.com/jrimmer/hermes-chatto-plugin/), and vendored in Felix' *chattolib*. 
-  - ncmro's **channels** for Pi: https://github.com/ai-outfitter/channels, *Pi extension: push channel events (email/Slack/Signal/GitHub) into an agent session; wake only on real work.*, MIT  
+  - ncrmro's **channels** for Pi: https://github.com/ai-outfitter/channels, *Pi extension: push channel events (email/Slack/Signal/GitHub) into an agent session; wake only on real work.*, MIT  
   This Pi extension watches notifications/mentions on different inbound channels (e.g. Chatto) and runs a durable Pi session on a match.
 
 ## Bridges
@@ -175,7 +175,7 @@ On Chatto HQ, we also had people importing their chat history from ChatGPT<!-- ,
 
 ## Further Reading and Listening
 
-- Chatto's documentation:
+- Chatto's **documentation**:
   - stable: https://docs.chatto.run/
   - dev: https://dev-docs.chatto.run/
   - Whatto Chatto? How Chatto works, and why: https://whatto.chatto.run/
