@@ -46,6 +46,8 @@ Template stuff for nickk:
 
 - **Proxmox Virtual Environment/LXC, and Incus** - MickLesk's Community Script: https://community-scripts.org/scripts/chatto, MIT  
   This closely follows Chatto's release cycle.  
+- jessedc's **chatto-on-lightsail**: https://github.com/jessedc/chatto-on-lightsail, MIT
+  Lightsail is AWS's Virtual Private Server (VPS) offering. This repository guides you through installing Chatto 0.6.1 on a Debian 13 AWS Lightsail VM, with S3 backups, Simple Notification Service (SNS) alerts, Simple Email Service (SES) transactional email, and administrative SSH over Tailscale.  
 - abl's **nix-chatto**: https://github.com/abl/nix-chatto, *Nix flake for the Chatto release binary*, MIT  
   Nix is a package manager, and NixOS is a Linux distribution based on Nix. It allows for reproducible builds and deployments, think "OS as code" - a declarative system configuration. A *Flake* can be imagined as part of a pipeline that builds these declarations, so nix-chatto is a quasi-installer for Chatto on NixOS.  
   NB: Go find the repo's 0.6 branch. Do *not* install Chatto sub 0.6.
